@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>chapter 49 to 52</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- 1. Create a signup form and display form data in your web
+page on submission. -->
+    <div class="authContainer">
+        <form class="authForm" id="form">
+            <h2>Join<span class="green"> OURTEAM</span></h2>
+            <p>Create an account to start working</p>
+            <input type="name" placeholder="Name" id="name" required />
+            <input type="email" placeholder="Email Address" id="email" required />
+            <input type="password" placeholder="Password" id="password" required />
+
+            <button type="button" class="authBtn" onclick="submitForm()">
+                Login
+            </button>
+        </form>
+        <div id="box"></div>
+    </div>
+    <!-- 2. Suppose in your webpage there is content area in which
+you have entered your item details, but user can only see
+some details on first look. When user clicks on “Read
+more” button, full detail of that particular item will be
+displayed. -->
+    <section class="content-area">
+        <div class="item-card">
+            <img src="https://plus.unsplash.com/premium_photo-1673514503535-0ef307e0c588?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8c2tldGNofGVufDB8fDB8fHww"
+                alt="Gaming Laptop" class="item-img" />
+            <h2 class="item-title">sketching</h2>
+
+            <p class="short-text">
+                Sketching is the most basic and natural form of drawing ✏️
+                In sketching, an artist usually uses a pencil or charcoal to create a light, rough drawing — without
+                focusing too much on colors. The main purpose of sketching is not to make a perfect final picture, but
+                to put an idea onto paper.
+            </p>
+
+            <p class="full-text" id="moreText1">
+                .Lines – straight, curved, light, or dark
+                .Shading – to show light and shadow
+                .Proportion – keeping the sizes of objects balanced
+                .Observation – carefully looking at what you are drawing
+
+                Sketching improves creativity, increases focus, and can even reduce stress. Many artists first create a
+                sketch and then turn it into a complete artwork.
+
+                
+            </p>
+
+            <button id="toggle" class="read-btn" onclick="toggleText()">
+                Read More
+            </button>
+        </div>
+    </section>
+    <!-- 3. In previous assignment you have created a tabular data
+using javascript. Let’s modify that. Create a form which
+takes student’s details and show each student detail in
+table. Each row of table must contain a delete button and
+an edit button. On click on delete button entire row should
+be deleted. On click on edit button, a hidden form will
+appear with the values of that row. -->
+    <section>
+        <form class="authForm" id="user">
+            <h1>Student <span class="green">Details</span></h1>
+            <input type="name" placeholder="Name" id="sname" required />
+            <input type="text" placeholder="Class" id="userClass" required />
+            <input type="text" placeholder="Age" id="age" required />
+            <input type="text" placeholder="Roll Number" id="num" required />
+
+            <button type="button" class="authBtn" onclick="addStuden()">
+                Submit
+            </button>
+        </form>
+        <table class="student-table">
+
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Name</th>
+                    <th>Class</th>
+                    <th>Age</th>
+                    <th>Roll Number</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="tBody">
+            </tbody>
+
+        </table>
+    </section>
+    <script src="app.js"></script>
+</body>
+
+</html>
